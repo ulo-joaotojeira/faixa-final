@@ -117,6 +117,8 @@ p{margin:0 0 1em;max-width:62ch}
 .ucs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .ucs li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px}
 .ucs li span{color:var(--o);font-weight:600}
+.ucs li small{display:block;font-size:13px;color:var(--g);margin-top:2px}
+.doc{font-size:14px;margin:0 0 4px}
 
 /* info */
 .info{background:var(--k);color:var(--p);border:0}
@@ -183,7 +185,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
     <span class="dates">14 · 15 · 17 · 18 dez 2026</span>
     <span class="where">ESECS, Leiria · Entrada livre</span>
    </div>
-   <p class="lead">Os alunos do 2.º ano do CTeSP de Música Digital mostram o trabalho do semestre em cinco sessões: duas performances ao vivo e três apresentações de projetos. A entrada é livre.</p>
+   <p class="lead">Os alunos do 2.º ano do CTeSP de Música Digital mostram o trabalho do semestre em cinco sessões: três performances ao vivo e duas apresentações de projetos. A entrada é livre.</p>
    <div class="ctas">
     <a class="cta" href="#programa">Ver o programa ↓</a>
     <a class="ghost" href="#info">Como chegar</a>
@@ -219,8 +221,8 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
    <div class="label">Em números</div>
    <ul class="ucs">
     <li><span>5</span>sessões</li>
-    <li><span>2</span>performances ao vivo</li>
-    <li><span>3</span>apresentações de projetos</li>
+    <li><span>3</span>performances ao vivo</li>
+    <li><span>2</span>apresentações de projetos</li>
     <li><span>4</span>dias: 14, 15, 17 e 18 de dezembro</li>
    </ul>
   </div>
@@ -232,15 +234,15 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
   <div class="two">
    <div class="label">O curso</div>
    <h2>CTeSP em Música Digital</h2>
-   <p>O CTeSP em Música Digital é um Curso Técnico Superior Profissional da Escola Superior de Educação e Ciências Sociais (ESECS), em Leiria. As sessões deste ciclo vêm de quatro unidades curriculares do 2.º ano.</p>
+   <p>O CTeSP em Música Digital é um Curso Técnico Superior Profissional da Escola Superior de Educação e Ciências Sociais (ESECS) da Universidade de Leiria e Oeste, em Leiria. As sessões deste ciclo vêm de quatro unidades curriculares do 2.º ano.</p>
   </div>
   <div class="side">
-   <div class="label">Unidades curriculares</div>
+   <div class="label">Unidades curriculares e docentes</div>
    <ul class="ucs">
-    <li><span>A</span>Música, Indivíduo e Sociedade</li>
-    <li><span>B</span>Laboratório de Artes Performativas</li>
-    <li><span>C</span>Laboratório de Criação Musical II</li>
-    <li><span>D</span>Música Digital – Live Performance</li>
+    <li><span>A</span><div>Música, Indivíduo e Sociedade<small>João Tojeira</small></div></li>
+    <li><span>B</span><div>Laboratório de Artes Performativas<small>Donato Rosa e João Tojeira</small></div></li>
+    <li><span>C</span><div>Laboratório de Criação Musical II<small>Luís Silva e João Tojeira</small></div></li>
+    <li><span>D</span><div>Música Digital – Live Performance<small>Ivo Melo</small></div></li>
    </ul>
   </div>
  </div>
@@ -275,12 +277,13 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
 {
 const DAYS=[{d:"14",w:"segunda"},{d:"15",w:"terça"},{d:"17",w:"quinta"},{d:"18",w:"sexta"}];
 const T=[
- {n:"01",day:"14",type:"a",uc:"Unidade curricular a anunciar",time:"",room:""},
- {n:"02",day:"15",type:"a",uc:"Música, Indivíduo e Sociedade",time:"",room:""},
+ {n:"01",day:"14",type:"a",uc:"Música, Indivíduo e Sociedade",time:"",room:""},
+ {n:"02",day:"15",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"",doc:"Donato Rosa"},
  {n:"03",day:"17",type:"p",uc:"Música Digital – Live Performance",time:"",room:""},
- {n:"04",day:"18",type:"a",uc:"Laboratório de Criação Musical II",time:"14h00",room:""},
- {n:"05",day:"18",type:"p",uc:"Laboratório de Artes Performativas",time:"",room:""}
+ {n:"04",day:"18",type:"a",uc:"Laboratório de Criação Musical II",time:"14h30",room:""},
+ {n:"05",day:"18",type:"p",uc:"Laboratório de Artes Performativas",time:"a seguir à sessão 04",room:"",doc:"João Tojeira"}
 ];
+const DOC={"Música, Indivíduo e Sociedade":"João Tojeira","Laboratório de Criação Musical II":"Luís Silva e João Tojeira","Laboratório de Artes Performativas":"Donato Rosa e João Tojeira","Música Digital – Live Performance":"Ivo Melo"};
 const typeName={a:"Apresentação de projetos",p:"Performance ao vivo"};
 function rnd(seed){let s=seed;return()=>{s=(s*9301+49297)%233280;return s/233280}}
 function wave(seed,n,w,h,cls){const r=rnd(seed);let out="";const bw=w/n;
@@ -295,12 +298,12 @@ document.getElementById("days").innerHTML=DAYS.map(D=>`<div class="day"><div cla
 
 document.getElementById("tracks").innerHTML=T.map(t=>{
  const D=DAYS.find(x=>x.d===t.day);
- const confirmed=!!t.time;
+ const confirmed=!!t.time;const exact=/\d+h\d+/.test(t.time);
  return `<article class="track" id="f${t.n}">
   <div class="num">${t.n}</div>
   <div class="when">${t.day} dez<small>${D.w}-feira · ${t.time?esc(t.time):"hora a anunciar"}</small></div>
-  <div class="what"><span class="tag ${t.type==="p"?"perf":""}">${typeName[t.type]}</span><h3>${esc(t.uc)}</h3>
-   <div class="status ${confirmed?"ok":""}">${t.room?esc(t.room):"Sala a definir"}${confirmed?" · data e hora confirmadas":""}</div></div>
+  <div class="what"><span class="tag ${t.type==="p"?"perf":""}">${typeName[t.type]}</span><h3>${esc(t.uc)}</h3>${(t.doc||DOC[t.uc])?`<div class="doc">${t.doc&&!t.doc.includes(" e ")?"Docente":"Docentes"}: ${esc(t.doc||DOC[t.uc])}</div>`:""}
+   <div class="status ${confirmed?"ok":""}">${t.room?esc(t.room):"Sala a definir"}${confirmed?(exact?" · data e hora confirmadas":" · data confirmada"):""}</div></div>
   <svg class="wave" viewBox="0 0 600 28" preserveAspectRatio="none" aria-hidden="true">${wave(+t.n*13,120,600,28,i=>t.n==="05"&&i>104)}</svg>
  </article>`}).join("");
 }
