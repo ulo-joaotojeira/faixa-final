@@ -281,7 +281,7 @@ const T=[
  {n:"02",day:"15",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"",doc:"Donato Rosa"},
  {n:"03",day:"17",type:"p",uc:"Música Digital – Live Performance",time:"",room:""},
  {n:"04",day:"18",type:"a",uc:"Laboratório de Criação Musical II",time:"14h30",room:""},
- {n:"05",day:"18",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"",doc:"João Tojeira"}
+ {n:"05",day:"18",type:"p",uc:"Laboratório de Artes Performativas",time:"a seguir à sessão 04",room:"",doc:"João Tojeira"}
 ];
 const DOC={"Música, Indivíduo e Sociedade":"João Tojeira","Laboratório de Criação Musical II":"Luís Silva e João Tojeira","Laboratório de Artes Performativas":"Donato Rosa e João Tojeira","Música Digital – Live Performance":"Ivo Melo"};
 const typeName={a:"Apresentação de projetos",p:"Performance ao vivo"};
@@ -298,12 +298,12 @@ document.getElementById("days").innerHTML=DAYS.map(D=>`<div class="day"><div cla
 
 document.getElementById("tracks").innerHTML=T.map(t=>{
  const D=DAYS.find(x=>x.d===t.day);
- const confirmed=!!t.time;const exact=/\d+h\d+/.test(t.time);
+ 
  return `<article class="track" id="f${t.n}">
   <div class="num">${t.n}</div>
   <div class="when">${t.day} dez<small>${D.w}-feira · ${t.time?esc(t.time):"hora a anunciar"}</small></div>
   <div class="what"><span class="tag ${t.type==="p"?"perf":""}">${typeName[t.type]}</span><h3>${esc(t.uc)}</h3>${(t.doc||DOC[t.uc])?`<div class="doc">${t.doc&&!t.doc.includes(" e ")?"Docente":"Docentes"}: ${esc(t.doc||DOC[t.uc])}</div>`:""}
-   <div class="status ${confirmed?"ok":""}">${t.room?esc(t.room):"Sala a definir"}${confirmed?(exact?" · data e hora confirmadas":" · data confirmada"):""}</div></div>
+   <div class="status">${t.room?esc(t.room):"Sala a definir"}</div></div>
   <svg class="wave" viewBox="0 0 600 28" preserveAspectRatio="none" aria-hidden="true">${wave(+t.n*13,120,600,28,i=>t.n==="05"&&i>104)}</svg>
  </article>`}).join("");
 }
