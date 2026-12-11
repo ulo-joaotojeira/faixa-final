@@ -13,25 +13,25 @@
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="Faixa Final">
 <meta property="og:title" content="Faixa Final · Ciclo de apresentações de Música Digital">
-<meta property="og:description" content="Cinco sessões abertas ao público com os alunos do 2.º ano do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. 14, 15, 17 e 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
+<meta property="og:description" content="Seis sessões abertas ao público com os estudantes do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. De 14 a 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
 <meta property="og:image" content="https://UTILIZADOR.github.io/REPOSITORIO/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Faixa Final: Ciclo de apresentações de Música Digital. 14, 15, 17 e 18 de dezembro de 2026, ESECS, Leiria.">
+<meta property="og:image:alt" content="Faixa Final: Ciclo de apresentações de Música Digital. 14 a 18 de dezembro de 2026, ESECS, Leiria.">
 <meta property="og:url" content="https://UTILIZADOR.github.io/REPOSITORIO/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Faixa Final · Ciclo de apresentações de Música Digital">
-<meta name="twitter:description" content="Cinco sessões abertas ao público com os alunos do 2.º ano do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. 14, 15, 17 e 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
+<meta name="twitter:description" content="Seis sessões abertas ao público com os estudantes do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. De 14 a 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
 <meta name="twitter:image" content="https://UTILIZADOR.github.io/REPOSITORIO/og-image.png">
-<meta name="claude:search" content="Website de um ciclo de apresentações de Música Digital com cinco sessões em dezembro de 2026. Mostra o programa como faixas numeradas numa linha de tempo, com datas, horários, salas e informações práticas. Visual a preto e branco-papel com acento laranja e forma de onda, ao estilo de um ecrã de DAW ou de uma página de festival.">
-<meta name="description" content="Cinco sessões abertas ao público com os alunos do 2.º ano do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. 14, 15, 17 e 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
+<meta name="claude:search" content="Website de um ciclo de apresentações de Música Digital com seis sessões em dezembro de 2026. Mostra o programa como faixas numeradas numa linha de tempo, com datas, horários, salas e informações práticas. Visual a preto e branco-papel com acento laranja e forma de onda, ao estilo de um ecrã de DAW ou de uma página de festival.">
+<meta name="description" content="Seis sessões abertas ao público com os estudantes do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. De 14 a 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: direto e curto, como um alinhamento de concerto.
    IDEA: a página comporta-se como a sessão de um DAW: cada sessão do ciclo é uma faixa numa linha de tempo.
-   PICTURE: o logotipo grande sobre preto e, por baixo, uma régua de três dias com as cinco faixas e uma agulha laranja.
+   PICTURE: o logotipo grande sobre preto e, por baixo, uma régua de cinco dias com as seis faixas e uma agulha laranja.
    COLOUR and TYPE: preto #0A0A0A e branco-papel #F2F0EA, laranja #FF5A1F só em datas e chamadas; Archivo Narrow + JetBrains Mono.
    LAYOUT: grelha de 12 colunas alinhada à esquerda, bandas a toda a largura, muito ar. */
 :root{--k:#0A0A0A;--p:#F2F0EA;--o:#FF5A1F;--g:#8a8984;--line:rgba(10,10,10,.14);--lineD:rgba(242,240,234,.16);color-scheme:light}
@@ -72,7 +72,7 @@ p{margin:0 0 1em;max-width:62ch}
 
 /* timeline picture */
 .tl{margin-top:clamp(40px,6vw,80px);border-top:1px solid var(--lineD);position:relative}
-.tl .days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tl .days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .tl .day{border-left:1px solid var(--lineD);padding:14px 14px 18px}
 .tl .day:first-child{border-left:0;padding-left:0}
 .tl .dh{font-size:13px;opacity:.7;margin-bottom:12px;white-space:nowrap}
@@ -108,6 +108,8 @@ p{margin:0 0 1em;max-width:62ch}
 .status.ok{color:var(--k)}
 .status.ok::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--o);margin-right:8px}
 .track .wave{grid-column:2/-1;height:28px;width:100%;display:block;margin-top:6px}
+.track .syn{grid-column:2/-1;margin-top:10px}
+.track .syn p{font-size:15px;max-width:72ch}
 .track .wave rect{fill:var(--k)}
 .track .wave .past{fill:var(--o)}
 
@@ -141,7 +143,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
  .hero .lead{grid-column:1/-1}
  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
  .tl .days{grid-template-columns:repeat(2,minmax(0,1fr))}
- .tl .day:nth-child(3){border-left:0;padding-left:0}
+ .tl .day:nth-child(odd){border-left:0;padding-left:0}
  .head{display:none}
 }
 @media (max-width:600px){
@@ -155,6 +157,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
  .track .num{font-size:40px}
  .track>.what{grid-column:2}
  .track .wave{grid-column:1/-1}
+ .track .syn{grid-column:1/-1}
  .top nav{gap:0 16px;font-size:13px}
 }
 </style>
@@ -182,10 +185,10 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
   <div class="grid">
    <h1 style="margin:0;grid-column:1/-1"><svg class="logo" viewBox="0 0 798 276" role="img" aria-label="Faixa Final: Ciclo de apresentações de Música Digital" style="color:#F2F0EA;display:block;width:100%;height:auto;aspect-ratio:798/276"><use href="#logo-ff"/></svg></h1>
    <div class="meta">
-    <span class="dates">14 · 15 · 17 · 18 dez 2026</span>
+    <span class="dates">14 a 18 dez 2026</span>
     <span class="where">ESECS, Leiria · Entrada livre</span>
    </div>
-   <p class="lead">Os alunos do 2.º ano do CTeSP de Música Digital mostram o trabalho do semestre em cinco sessões: três performances ao vivo e duas apresentações de projetos. A entrada é livre.</p>
+   <p class="lead">Os estudantes do CTeSP de Música Digital mostram o trabalho do semestre em seis sessões: três performances ao vivo e três apresentações de projetos. A entrada é livre.</p>
    <div class="ctas">
     <a class="cta" href="#programa">Ver o programa ↓</a>
     <a class="ghost" href="#info">Como chegar</a>
@@ -205,7 +208,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
   <div class="label">Alinhamento</div>
   <h2>Programa</h2>
   <div id="tracks"></div>
-  <p class="status" style="margin-top:20px">As salas e os horários em falta são anunciados aqui assim que estiverem fechados.</p>
+  <p class="status" style="margin-top:20px">A sala da sessão 05 é anunciada aqui assim que estiver fechada.</p>
  </div>
 </section>
 
@@ -214,16 +217,16 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
   <div class="two">
    <div class="label">Sobre o ciclo</div>
    <h2>O semestre, tocado em público</h2>
-   <p>Na Faixa Final, o trabalho feito nas aulas deste semestre é apresentado em público. Os alunos do 2.º ano do CTeSP de Música Digital tocam ao vivo e explicam os seus projetos em cinco sessões na ESECS.</p>
+   <p>Na Faixa Final, o trabalho feito nas aulas deste semestre é apresentado em público. Os estudantes do CTeSP de Música Digital tocam ao vivo e explicam os seus projetos em seis sessões na ESECS.</p>
    <p>Os docentes do curso abriram as sessões à comunidade académica e a quem quiser aparecer, porque querem dar a conhecer o curso e aproximá-lo de quem está fora da escola.</p>
   </div>
   <div class="side">
    <div class="label">Em números</div>
    <ul class="ucs">
-    <li><span>5</span>sessões</li>
+    <li><span>6</span>sessões</li>
     <li><span>3</span>performances ao vivo</li>
-    <li><span>2</span>apresentações de projetos</li>
-    <li><span>4</span>dias: 14, 15, 17 e 18 de dezembro</li>
+    <li><span>3</span>apresentações de projetos</li>
+    <li><span>5</span>dias: de 14 a 18 de dezembro</li>
    </ul>
   </div>
  </div>
@@ -234,7 +237,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
   <div class="two">
    <div class="label">O curso</div>
    <h2>CTeSP em Música Digital</h2>
-   <p>O CTeSP em Música Digital é um Curso Técnico Superior Profissional da Escola Superior de Educação e Ciências Sociais (ESECS) da Universidade de Leiria e Oeste, em Leiria. As sessões deste ciclo vêm de quatro unidades curriculares do 2.º ano.</p>
+   <p>O CTeSP em Música Digital é um Curso Técnico Superior Profissional da Escola Superior de Educação e Ciências Sociais (ESECS) da Universidade de Leiria e Oeste, em Leiria. As sessões deste ciclo vêm de cinco unidades curriculares do curso.</p>
   </div>
   <div class="side">
    <div class="label">Unidades curriculares e docentes</div>
@@ -243,6 +246,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
     <li><span>B</span><div>Laboratório de Artes Performativas<small>Donato Rosa e João Tojeira</small></div></li>
     <li><span>C</span><div>Laboratório de Criação Musical II<small>Luís Silva e João Tojeira</small></div></li>
     <li><span>D</span><div>Música Digital – Live Performance<small>Ivo Melo</small></div></li>
+    <li><span>E</span><div>Introdução à Produção Musical<small>Luís Silva</small></div></li>
    </ul>
   </div>
  </div>
@@ -253,10 +257,10 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
   <div class="label">Informações</div>
   <h2>Antes de vir</h2>
   <div class="facts">
-   <div class="fact"><h3>Onde</h3><p>Escola Superior de Educação e Ciências Sociais, Leiria. As sessões decorrem em salas de aula da escola; a sala de cada sessão aparece no programa.</p></div>
+   <div class="fact"><h3>Onde</h3><p>Escola Superior de Educação e Ciências Sociais, Leiria. As sessões decorrem em salas de aula, nos estúdios e no Auditório 2 do Edifício B. O local de cada sessão aparece no programa.</p></div>
    <div class="fact"><h3>Entrada</h3><p>Livre. Aberta à comunidade académica e ao público em geral.</p></div>
    <div class="fact" id="contactos"><h3>Contacto</h3><p>Prof. João Tojeira<br><a href="mailto:joao.tojeira@ulo.pt" style="color:var(--o)">joao.tojeira@ulo.pt</a></p></div>
-   <div class="fact"><h3>Datas</h3><p><span style="color:var(--o)">14, 15, 17 e 18 de dezembro de 2026.</span> Algumas salas e horários ainda não estão fechados; atualizamos esta página quando houver confirmação.</p></div>
+   <div class="fact"><h3>Datas</h3><p><span style="color:var(--o)">De 14 a 18 de dezembro de 2026.</span> Falta fechar a sala da sessão 05; atualizamos esta página quando houver confirmação.</p></div>
   </div>
  </div>
 </section>
@@ -266,7 +270,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
  <div class="wrap">
   <div>
    <svg class="fl" viewBox="0 0 798 276" role="img" aria-label="Faixa Final" style="color:#0A0A0A;display:block;width:100%;height:auto;aspect-ratio:798/276"><use href="#logo-ff"/></svg>
-   <small>CTeSP em Música Digital · 2.º ano · 2026</small>
+   <small>CTeSP em Música Digital · 2026</small>
    <small style="margin-top:4px">Contacto: Prof. João Tojeira · <a href="mailto:joao.tojeira@ulo.pt">joao.tojeira@ulo.pt</a></small>
   </div>
   <svg class="ulo" viewBox="0 0 1812.64 851.26" role="img" aria-label="Universidade de Leiria e Oeste, Escola de Educação e Ciências Sociais" style="color:#0A0A0A;display:block;width:100%;height:auto;aspect-ratio:1812.64/851.26"><use href="#logo-ulo"/></svg>
@@ -275,15 +279,26 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
 
 <script>
 {
-const DAYS=[{d:"14",w:"segunda"},{d:"15",w:"terça"},{d:"17",w:"quinta"},{d:"18",w:"sexta"}];
+const DAYS=[{d:"14",w:"segunda"},{d:"15",w:"terça"},{d:"16",w:"quarta"},{d:"17",w:"quinta"},{d:"18",w:"sexta"}];
 const T=[
- {n:"01",day:"14",type:"a",uc:"Música, Indivíduo e Sociedade",time:"",room:""},
- {n:"02",day:"15",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"",doc:"Donato Rosa"},
- {n:"03",day:"17",type:"p",uc:"Música Digital – Live Performance",time:"",room:""},
- {n:"04",day:"18",type:"a",uc:"Laboratório de Criação Musical II",time:"14h30",room:""},
- {n:"05",day:"18",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"",doc:"João Tojeira"}
+ {n:"01",day:"14",type:"a",uc:"Música, Indivíduo e Sociedade",time:"10h00",room:"Sala A.0.3",syn:[
+  "Os estudantes apresentam o trabalho final da unidade curricular. Os temas são variados e todos tocam em questões da atualidade."]},
+ {n:"02",day:"15",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"Sala A.S.0.19",doc:"Donato Rosa",syn:[
+  "Os estudantes apresentam os projetos feitos na componente de Laboratório de Artes Performativas lecionada por Donato Rosa.",
+  "A sessão junta experiências de criação sonora muito diferentes: sonoplastias e ambientes sonoros para imagem, composições feitas a partir de sons captados e gravados, e propostas performativas com controladores MIDI da Playtronica. Em todos os trabalhos, o som é matéria de criação e cruza-se com a tecnologia, a experimentação, a imagem, o espaço, o gesto e a performance."]},
+ {n:"03",day:"16",type:"a",uc:"Introdução à Produção Musical",time:"11h00",room:"Estúdios e ilhas",syn:[
+  "Apresentação pública dos projetos finais de Introdução à Produção Musical, feitos pelos estudantes ao longo deste semestre. Para muitos, foi a primeira experiência de produção musical.",
+  "A sessão é itinerante. Os estudantes, organizados em grupos, ocupam as ilhas e as salas do estúdio, e o público, também dividido em grupos, passa por cada espaço à vez. Em cada sala há uma breve apresentação do projeto e a audição do resultado final, o que permite conhecer de perto a composição, a gravação e a produção de cada trabalho e ouvir o que daí saiu.",
+  "Com esta sessão, a unidade curricular quer valorizar o percurso dos estudantes, partilhar o que aprenderam e aproximar a comunidade académica e o público da produção musical em estúdio."]},
+ {n:"04",day:"17",type:"p",uc:"Música Digital – Live Performance",time:"14h30",room:"Edifício B, Auditório 2",syn:[
+  "A apresentação final de Live Performance reúne o trabalho que os alunos fizeram ao longo do semestre, entre a exploração, a experimentação e a criação musical. Cada aluno partiu de uma música à sua escolha, desconstruiu a composição original e procurou outras possibilidades sonoras até lhe dar uma identidade nova, pensada para tocar ao vivo.",
+  "Com equipamentos MIDI e instrumentos musicais, cada um encontrou a sua maneira de interpretar e recriar a música escolhida, a explorar a relação entre tecnologia, som e expressão artística. Em palco ouvem-se performances que mostram o percurso criativo de cada projeto e o trabalho de preparação para o concerto."]},
+ {n:"05",day:"18",type:"a",uc:"Laboratório de Criação Musical II",time:"14h00",room:"",syn:[
+  "Os estudantes apresentam os projetos finais de Laboratório de Criação Musical II, desenvolvidos ao longo do semestre."]},
+ {n:"06",day:"18",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"Sala A.0.4",doc:"João Tojeira",syn:[
+  "Segunda sessão de Laboratório de Artes Performativas, agora com os trabalhos da componente lecionada por João Tojeira. É uma performance diferente da de dia 15."]}
 ];
-const DOC={"Música, Indivíduo e Sociedade":"João Tojeira","Laboratório de Criação Musical II":"Luís Silva e João Tojeira","Laboratório de Artes Performativas":"Donato Rosa e João Tojeira","Música Digital – Live Performance":"Ivo Melo"};
+const DOC={"Introdução à Produção Musical":"Luís Silva","Música, Indivíduo e Sociedade":"João Tojeira","Laboratório de Criação Musical II":"Luís Silva e João Tojeira","Laboratório de Artes Performativas":"Donato Rosa e João Tojeira","Música Digital – Live Performance":"Ivo Melo"};
 const typeName={a:"Apresentação de projetos",p:"Performance ao vivo"};
 function rnd(seed){let s=seed;return()=>{s=(s*9301+49297)%233280;return s/233280}}
 function wave(seed,n,w,h,cls){const r=rnd(seed);let out="";const bw=w/n;
@@ -302,9 +317,10 @@ document.getElementById("tracks").innerHTML=T.map(t=>{
  return `<article class="track" id="f${t.n}">
   <div class="num">${t.n}</div>
   <div class="when">${t.day} dez<small>${D.w}-feira · ${t.time?esc(t.time):"hora a anunciar"}</small></div>
-  <div class="what"><span class="tag ${t.type==="p"?"perf":""}">${typeName[t.type]}</span><h3>${esc(t.uc)}</h3>${(t.doc||DOC[t.uc])?`<div class="doc">${t.doc&&!t.doc.includes(" e ")?"Docente":"Docentes"}: ${esc(t.doc||DOC[t.uc])}</div>`:""}
-   <div class="status">${t.room?esc(t.room):"Sala a definir"}</div></div>
-  <svg class="wave" viewBox="0 0 600 28" preserveAspectRatio="none" aria-hidden="true">${wave(+t.n*13,120,600,28,i=>t.n==="05"&&i>104)}</svg>
+  <div class="what"><span class="tag ${t.type==="p"?"perf":""}">${typeName[t.type]}</span>${t.tag?` <span class="tag">${esc(t.tag)}</span>`:""}<h3>${esc(t.uc)}</h3>${(t.doc||DOC[t.uc])?`<div class="doc">${(t.doc||DOC[t.uc]).includes(" e ")?"Docentes":"Docente"}: ${esc(t.doc||DOC[t.uc])}</div>`:""}
+   <div class="status ${t.room?"ok":""}">${t.room?esc(t.room):"Sala a definir"}</div></div>
+  ${t.syn?`<div class="syn">${t.syn.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`:""}
+  <svg class="wave" viewBox="0 0 600 28" preserveAspectRatio="none" aria-hidden="true">${wave(+t.n*13,120,600,28,i=>t.n==="06"&&i>104)}</svg>
  </article>`}).join("");
 }
 </script>

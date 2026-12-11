@@ -1,6 +1,6 @@
 # Faixa Final
 
-Site do ciclo "Faixa Final: Ciclo de apresentações de Música Digital" (CTeSP em Música Digital, ESECS). Sessões a 14, 15, 17 e 18 de dezembro de 2026.
+Site do ciclo "Faixa Final: Ciclo de apresentações de Música Digital" (CTeSP em Música Digital, ESECS). Seis sessões, de 14 a 18 de dezembro de 2026.
 
 ## Publicar no GitHub Pages
 
