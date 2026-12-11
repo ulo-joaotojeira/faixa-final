@@ -2,11 +2,12 @@
 
 Site do ciclo "Faixa Final: Ciclo de apresentações de Música Digital" (CTeSP em Música Digital, ESECS). Seis sessões, de 14 a 18 de dezembro de 2026.
 
+Endereço: https://ulo-joaotojeira.github.io/faixa-final/
+
 ## Publicar no GitHub Pages
 
 1. Envia todos os ficheiros desta pasta para a raiz do repositório, incluindo o `.nojekyll`.
 2. No repositório, vai a Settings > Pages, escolhe "Deploy from a branch", a branch `main` e a pasta `/ (root)`.
-3. No `index.html`, troca `UTILIZADOR` e `REPOSITORIO` pelo teu utilizador e pelo nome do repositório. Aparecem em três linhas: `og:url`, `og:image` e `twitter:image`. Sem isto, a imagem de partilha não aparece nas redes sociais.
 
 ## Ficheiros
 
