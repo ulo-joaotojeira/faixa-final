@@ -8,21 +8,21 @@
 <link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0A0A0A">
-<!-- Partilha (Open Graph / redes sociais): substitui UTILIZADOR e REPOSITORIO pelo teu utilizador e nome do repositório no GitHub (3 sítios: og:url, og:image, twitter:image). -->
+<!-- Partilha (Open Graph / redes sociais). Site publicado em https://ulo-joaotojeira.github.io/faixa-final/ -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="Faixa Final">
 <meta property="og:title" content="Faixa Final · Ciclo de apresentações de Música Digital">
 <meta property="og:description" content="Seis sessões abertas ao público com os estudantes do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. De 14 a 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
-<meta property="og:image" content="https://UTILIZADOR.github.io/REPOSITORIO/og-image.png">
+<meta property="og:image" content="https://ulo-joaotojeira.github.io/faixa-final/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Faixa Final: Ciclo de apresentações de Música Digital. 14 a 18 de dezembro de 2026, ESECS, Leiria.">
-<meta property="og:url" content="https://UTILIZADOR.github.io/REPOSITORIO/">
+<meta property="og:url" content="https://ulo-joaotojeira.github.io/faixa-final/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Faixa Final · Ciclo de apresentações de Música Digital">
 <meta name="twitter:description" content="Seis sessões abertas ao público com os estudantes do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. De 14 a 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
-<meta name="twitter:image" content="https://UTILIZADOR.github.io/REPOSITORIO/og-image.png">
+<meta name="twitter:image" content="https://ulo-joaotojeira.github.io/faixa-final/og-image.png">
 <meta name="claude:search" content="Website de um ciclo de apresentações de Música Digital com seis sessões em dezembro de 2026. Mostra o programa como faixas numeradas numa linha de tempo, com datas, horários, salas e informações práticas. Visual a preto e branco-papel com acento laranja e forma de onda, ao estilo de um ecrã de DAW ou de uma página de festival.">
 <meta name="description" content="Seis sessões abertas ao público com os estudantes do CTeSP de Música Digital: performances ao vivo e apresentações de projetos. De 14 a 18 de dezembro de 2026, na ESECS, em Leiria. Entrada livre.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -208,7 +208,6 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
   <div class="label">Alinhamento</div>
   <h2>Programa</h2>
   <div id="tracks"></div>
-  <p class="status" style="margin-top:20px">A sala da sessão 05 é anunciada aqui assim que estiver fechada.</p>
  </div>
 </section>
 
@@ -260,7 +259,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
    <div class="fact"><h3>Onde</h3><p>Escola Superior de Educação e Ciências Sociais, Leiria. As sessões decorrem em salas de aula, nos estúdios e no Auditório 2 do Edifício B. O local de cada sessão aparece no programa.</p></div>
    <div class="fact"><h3>Entrada</h3><p>Livre. Aberta à comunidade académica e ao público em geral.</p></div>
    <div class="fact" id="contactos"><h3>Contacto</h3><p>Prof. João Tojeira<br><a href="mailto:joao.tojeira@ulo.pt" style="color:var(--o)">joao.tojeira@ulo.pt</a></p></div>
-   <div class="fact"><h3>Datas</h3><p><span style="color:var(--o)">De 14 a 18 de dezembro de 2026.</span> Falta fechar a sala da sessão 05; atualizamos esta página quando houver confirmação.</p></div>
+   <div class="fact"><h3>Datas</h3><p><span style="color:var(--o)">De 14 a 18 de dezembro de 2026.</span> A hora e a sala de cada sessão estão no programa.</p></div>
   </div>
  </div>
 </section>
@@ -282,7 +281,7 @@ footer small{display:block;font-size:13px;color:var(--g);margin-top:16px}
 const DAYS=[{d:"14",w:"segunda"},{d:"15",w:"terça"},{d:"16",w:"quarta"},{d:"17",w:"quinta"},{d:"18",w:"sexta"}];
 const T=[
  {n:"01",day:"14",type:"a",uc:"Música, Indivíduo e Sociedade",time:"10h00",room:"Sala A.0.3",syn:[
-  "Os estudantes apresentam o trabalho final da unidade curricular. Os temas são variados e todos tocam em questões da atualidade."]},
+  "O ciclo abre com a apresentação dos trabalhos finais de Música, Indivíduo e Sociedade. Cada trabalho parte de um tema da atualidade e procura perceber o lugar que a música ocupa na vida de cada pessoa e na sociedade.","Os temas são muito variados, e a sessão é uma boa ocasião para ouvir o que os estudantes pensam sobre a música que nos rodeia."]},
  {n:"02",day:"15",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"Sala A.S.0.19",doc:"Donato Rosa",syn:[
   "Os estudantes apresentam os projetos feitos na componente de Laboratório de Artes Performativas lecionada por Donato Rosa.",
   "A sessão junta experiências de criação sonora muito diferentes: sonoplastias e ambientes sonoros para imagem, composições feitas a partir de sons captados e gravados, e propostas performativas com controladores MIDI da Playtronica. Em todos os trabalhos, o som é matéria de criação e cruza-se com a tecnologia, a experimentação, a imagem, o espaço, o gesto e a performance."]},
@@ -293,10 +292,10 @@ const T=[
  {n:"04",day:"17",type:"p",uc:"Música Digital – Live Performance",time:"14h30",room:"Edifício B, Auditório 2",syn:[
   "A apresentação final de Live Performance reúne o trabalho que os alunos fizeram ao longo do semestre, entre a exploração, a experimentação e a criação musical. Cada aluno partiu de uma música à sua escolha, desconstruiu a composição original e procurou outras possibilidades sonoras até lhe dar uma identidade nova, pensada para tocar ao vivo.",
   "Com equipamentos MIDI e instrumentos musicais, cada um encontrou a sua maneira de interpretar e recriar a música escolhida, a explorar a relação entre tecnologia, som e expressão artística. Em palco ouvem-se performances que mostram o percurso criativo de cada projeto e o trabalho de preparação para o concerto."]},
- {n:"05",day:"18",type:"a",uc:"Laboratório de Criação Musical II",time:"14h00",room:"",syn:[
-  "Os estudantes apresentam os projetos finais de Laboratório de Criação Musical II, desenvolvidos ao longo do semestre."]},
+ {n:"05",day:"18",type:"a",uc:"Laboratório de Criação Musical II",time:"14h00",room:"Sala B.S.1.38",syn:[
+  "Os estudantes apresentam os projetos de criação musical que desenvolveram ao longo do semestre em Laboratório de Criação Musical II.","Cada apresentação mostra o resultado e o caminho até lá: a ideia de partida, as escolhas de composição e produção e a versão final do trabalho."]},
  {n:"06",day:"18",type:"p",uc:"Laboratório de Artes Performativas",time:"17h00",room:"Sala A.0.4",doc:"João Tojeira",syn:[
-  "Segunda sessão de Laboratório de Artes Performativas, agora com os trabalhos da componente lecionada por João Tojeira. É uma performance diferente da de dia 15."]}
+  "O ciclo fecha com a segunda sessão de Laboratório de Artes Performativas, uma performance diferente da de dia 15.","Os estudantes levam ao vivo os trabalhos de outra componente da unidade curricular, com novas propostas de criação sonora pensadas para o momento da performance."]}
 ];
 const DOC={"Introdução à Produção Musical":"Luís Silva","Música, Indivíduo e Sociedade":"João Tojeira","Laboratório de Criação Musical II":"Luís Silva e João Tojeira","Laboratório de Artes Performativas":"Donato Rosa e João Tojeira","Música Digital – Live Performance":"Ivo Melo"};
 const typeName={a:"Apresentação de projetos",p:"Performance ao vivo"};
